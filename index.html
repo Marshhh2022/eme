@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>eme</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="logo" href="#">eme</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Welcome to eme</h1>
+      <p>A simple, clean starting point for something great.</p>
+      <a class="button" href="#about">Learn more</a>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>This is a small static website. Edit <code>index.html</code> and <code>style.css</code> to make it your own.</p>
+    </section>
+
+    <section id="features">
+      <h2>Features</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Fast</h3>
+          <p>Plain HTML and CSS. No build step, no dependencies.</p>
+        </div>
+        <div class="card">
+          <h3>Responsive</h3>
+          <p>Looks good on phones, tablets and desktops.</p>
+        </div>
+        <div class="card">
+          <h3>Easy to host</h3>
+          <p>Works on GitHub Pages or any static host.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Have a question? Open an issue on the <a href="https://github.com/Marshhh2022/eme">GitHub repo</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> eme</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
