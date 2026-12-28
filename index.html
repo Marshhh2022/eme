@@ -1538,7 +1538,7 @@
         "TO MY MAN",
         "When I look at you, I see so much more than the love of my life. I see strength. I see patience. I see a man who gives his all, even on the hardest days. I see how hard you work, how much you carry, and how you still show up with love. I see you. I respect you. I believe in you. I've got your back, always. And I hope you never forget how deeply I love and appreciate you."
       ],
-      signature: "Forever yours"
+      signature: ""
     };
     // =========================================================
 
@@ -2201,7 +2201,7 @@
         if (i < full.length) {
           i++;
           setTimeout(step, full[i - 1] === "." ? 240 : 18);
-        } else {
+        } else if (CONFIG.signature) {
           const sig = document.createElement("div");
           sig.className = "sig";
           sig.textContent = "\n" + CONFIG.signature;
